@@ -2,14 +2,14 @@ We hebben van Stichting Accessibility de opdracht gekregen om een virtual realit
 
 # Inhoud
 
-## [Organisatorische context](https://github.com/HU-ICT-LAB/VR-Cache/wiki/2.-Organisatorische-context)
-Op deze pagina wordt omschreven hoe Stichting Accessibility als organisatie in elkaar zit en wie hierbij betrokken zijn.
-
 ## [Aanleiding](https://github.com/HU-ICT-LAB/VR-Cache/wiki/2.-Aanleiding)
 Op deze pagina wordt een korte inleiding gegeven over hoe de opdracht is ontstaan.
 
-## [Opdracht](https://github.com/HU-ICT-LAB/VR-Cache/wiki/3.-Opdracht)
+## [Organisatorische context](https://github.com/HU-ICT-LAB/VR-Cache/wiki/3.-Organisatorische-context)
+Op deze pagina wordt omschreven hoe Stichting Accessibility als organisatie in elkaar zit en wie hierbij betrokken zijn.
+
+## [Opdracht](https://github.com/HU-ICT-LAB/VR-Cache/wiki/4.-Opdracht)
 Op deze pagina wordt omschreven wat de opdracht inhoudt en wat er opgeleverd gaat worden.
 
-## [Aanpak](https://github.com/HU-ICT-LAB/VR-Cache/wiki/4.-Aanpak)
+## [Aanpak](https://github.com/HU-ICT-LAB/VR-Cache/wiki/5.-Aanpak)
 Op deze pagina wordt omschreven hoe we te werk zullen gaan binnen het project.
