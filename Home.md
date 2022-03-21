@@ -1,4 +1,4 @@
-We hebben van [Stichting Accessibility](https://www.accessibility.nl/) de opdracht gekregen om een virtual reality game maken voor mensen met een beperking. Ze willen graag meer te weten komen over hoe virtual reality ingezet kan worden voor mensen met een beperking. In de game die we gaan maken is het doel om binnen een virtual reality wereld op zoek te gaan naar een cache die ergens verstopt is binnen een zo snel mogelijke tijd.
+We hebben van [Stichting Accessibility](https://www.accessibility.nl/) de opdracht gekregen om een virtual reality game maken voor mensen met een beperking. Ze willen graag meer te weten komen over hoe virtual reality ingezet kan worden voor mensen met een beperking. In de game die we gaan maken is het doel om binnen een virtual reality wereld op zoek te gaan naar een [cache](https://en.wikipedia.org/wiki/Geocaching#Geocaches) die ergens verstopt is binnen een zo snel mogelijke tijd.
 
 # Inhoud
 
