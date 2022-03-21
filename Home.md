@@ -2,11 +2,11 @@ We hebben van [Stichting Accessibility](https://www.accessibility.nl/) de opdrac
 
 # Inhoud
 
-## [Aanleiding](https://github.com/HU-ICT-LAB/VR-Cache/wiki/2.-Aanleiding)
-Op deze pagina wordt een korte inleiding gegeven over hoe de opdracht is ontstaan.
-
 ## [Organisatorische context](https://github.com/HU-ICT-LAB/VR-Cache/wiki/3.-Organisatorische-context)
 Op deze pagina wordt omschreven hoe [Stichting Accessibility](https://www.accessibility.nl/) als organisatie in elkaar zit en wie hierbij betrokken zijn.
+
+## [Aanleiding](https://github.com/HU-ICT-LAB/VR-Cache/wiki/2.-Aanleiding)
+Op deze pagina wordt een korte inleiding gegeven over hoe de opdracht is ontstaan.
 
 ## [Opdracht](https://github.com/HU-ICT-LAB/VR-Cache/wiki/4.-Opdracht)
 Op deze pagina wordt omschreven wat de opdracht inhoudt en wat er opgeleverd gaat worden.
