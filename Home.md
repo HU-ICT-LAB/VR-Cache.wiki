@@ -2,14 +2,6 @@ We hebben van [Stichting Accessibility](https://www.accessibility.nl/) de opdrac
 
 # Inhoud
 
-## [Organisatorische context](https://github.com/HU-ICT-LAB/VR-Cache/wiki/2.-Organisatorische-context)
-Op deze pagina wordt omschreven hoe [Stichting Accessibility](https://www.accessibility.nl/) als organisatie in elkaar zit en wie hierbij betrokken zijn.
+In deze wiki is informatie te vinden over het virtual reality geocaching project. Er zijn verschillende organisaties en personen betrokken bij dit project, deze staan beschreven op de pagina [Organisatorische context](https://github.com/HU-ICT-LAB/VR-Cache/wiki/2.-Organisatorische-context). We gaan hier dieper in op wie er betrokken zijn en wat voor invloed zij hebben op het project. Om meer te weten te komen over het ontstaan van de opdracht kan je de [Aanleiding](https://github.com/HU-ICT-LAB/VR-Cache/wiki/3.-Aanleiding) lezen. Hier omschrijven we hoe de opdracht tot stand is gekomen en wie hierbij betrokken waren. 
 
-## [Aanleiding](https://github.com/HU-ICT-LAB/VR-Cache/wiki/3.-Aanleiding)
-Op deze pagina wordt een korte inleiding gegeven over hoe de opdracht is ontstaan.
-
-## [Opdracht](https://github.com/HU-ICT-LAB/VR-Cache/wiki/4.-Opdracht)
-Op deze pagina wordt omschreven wat de opdracht inhoudt en wat er opgeleverd gaat worden.
-
-## [Aanpak](https://github.com/HU-ICT-LAB/VR-Cache/wiki/5.-Aanpak)
-Op deze pagina wordt omschreven hoe we te werk zullen gaan binnen het project.
+We zijn gevraagd om een [geocaching](https://wikipedia.org/wiki/Geocaching) spel te ontwikkelen met virtual reality, wat dit precies inhoudt is te lezen in het hoofdstuk [Opdracht](https://github.com/HU-ICT-LAB/VR-Cache/wiki/4.-Opdracht). In het hoofdstuk [Aanpak](https://github.com/HU-ICT-LAB/VR-Cache/wiki/5.-Aanpak) gaan we in op hoe we te werk zullen gaan, welke technieken er gebruikt worden en wat de minimal viable products zijn.
