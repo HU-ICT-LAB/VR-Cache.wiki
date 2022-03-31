@@ -1,7 +1,5 @@
 We hebben van [Stichting Accessibility](https://www.accessibility.nl/) de opdracht gekregen om een virtual reality game maken voor mensen met een beperking. Ze willen graag meer te weten komen over hoe virtual reality ingezet kan worden voor mensen met een beperking. In de game die we gaan maken is het doel om binnen een virtual reality wereld op zoek te gaan naar een [cache](https://en.wikipedia.org/wiki/Geocaching#Geocaches) die ergens verstopt is binnen een zo snel mogelijke tijd.
 
-# Inhoud
-
 In deze wiki is informatie te vinden over het virtual reality geocaching project. Er zijn verschillende organisaties en personen betrokken bij dit project, deze staan beschreven op de pagina [Organisatorische context](https://github.com/HU-ICT-LAB/VR-Cache/wiki/2.-Organisatorische-context). We gaan hier dieper in op wie er betrokken zijn en wat voor invloed zij hebben op het project. Om meer te weten te komen over het ontstaan van de opdracht kan je de [Aanleiding](https://github.com/HU-ICT-LAB/VR-Cache/wiki/3.-Aanleiding) lezen. Hier omschrijven we hoe de opdracht tot stand is gekomen en wie hierbij betrokken waren. 
 
 We zijn gevraagd om een [geocaching](https://wikipedia.org/wiki/Geocaching) spel te ontwikkelen met virtual reality, wat dit precies inhoudt is te lezen in het hoofdstuk [Opdracht](https://github.com/HU-ICT-LAB/VR-Cache/wiki/4.-Opdracht). In het hoofdstuk [Aanpak](https://github.com/HU-ICT-LAB/VR-Cache/wiki/5.-Aanpak) gaan we in op hoe we te werk zullen gaan, welke technieken er gebruikt worden en wat de minimal viable products zijn.
