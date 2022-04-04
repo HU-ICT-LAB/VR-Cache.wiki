@@ -5,3 +5,4 @@
 3. [Aanleiding](https://github.com/HU-ICT-LAB/VR-Cache/wiki/3.-Aanleiding)
 4. [Opdracht](https://github.com/HU-ICT-LAB/VR-Cache/wiki/4.-Opdracht)
 5. [Aanpak](https://github.com/HU-ICT-LAB/VR-Cache/wiki/5.-Aanpak)
+6. [Notities](https://github.com/HU-ICT-LAB/VR-Cache/wiki/Notities)
