@@ -1,7 +1,7 @@
 ## Voorbeelden van games die goed toegankelijk zijn?
-Horizon Zero Dawn
-The Last Of Us II
-[Swamp](https://www.youtube.com/watch?v=4YVvvPGKsA0)
+- Horizon Zero Dawn
+- The Last Of Us II
+- [Swamp](https://www.youtube.com/watch?v=4YVvvPGKsA0)
 
 ## Hoe maak je geluiden duidelijk en onderscheidbaar?
 - Laat objecten logische natuurlijke geluiden maken zoals hout en steen
