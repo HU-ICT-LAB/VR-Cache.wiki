@@ -32,5 +32,4 @@ Stel je voor je loopt een bos in:
 - Ambient sounds (wind door de bomen, takjes waar je op loopt en vogels)
 
 ## Toegankelijkheid / Inclusiviteit
-De game is volledig te spelen voor mensen met een beperking
-De game is volledig te spelen maar er zijn omwegen of dingen uitgelaten
+De game is volledig te spelen voor mensen met een beperking / De game is volledig te spelen maar er zijn omwegen of dingen uitgelaten
