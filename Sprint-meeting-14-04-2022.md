@@ -6,20 +6,20 @@ Kijken naar mogelijkheden om de performance van A-Frame te verbeteren.
 - Hitboxes uitzetten als ze uit de speler zijn bereik zijn
 - Objecten niet renderen als je ze niet ziet
 
-De wereld kan beter ingericht worden met web components. Zo krijgen we één component voor de wereld, een component voor de bomen en alle andere objecten. Zo kunnen we in één keer alle objecten aanpassen.
+**De wereld kan beter ingericht worden met web components. Zo krijgen we één component voor de wereld, een component voor de bomen en alle andere objecten. Zo kunnen we in één keer alle objecten aanpassen.**
 
-De wereld moet een border krijgen zodat je er niet uit kan lopen.
+**De wereld moet een border krijgen zodat je er niet uit kan lopen.**
 
 Een idee wat gegeven is is om een soort zaklantaarn te maken die aangeeft waar je op schijnt als je op een knop drukt.
 
 In de toekomst zodra het spel meer vorm heeft is het ook belangrijk om te kijken naar meerdere testpersonen voor verschillende ervaringen.
 
 # Nabespreking
-De MVP's moeten bijgewerkt worden zodat alle user stories en tasks erin staan.
+**De MVP's moeten bijgewerkt worden zodat alle user stories en tasks erin staan.**
 
-Alle tasks die momenteel in de user story issues staan moeten losgetrokken worden en eigen task issues krijgen.
+**Alle tasks die momenteel in de user story issues staan moeten losgetrokken worden en eigen task issues krijgen.**
 
-Belangrijk om te focussen op 1 milestone, extra dingen kunnen later ook nog. Dingen zoals een timer hebben een lagere prioriteit momenteel.
+**Belangrijk om te focussen op 1 milestone, extra dingen kunnen later ook nog. Dingen zoals een timer hebben een lagere prioriteit momenteel.**
 
 De opdracht pagina moet duidelijker maken wat de hoofdvraag is en wat de deelvragen zijn. Bijvoorbeeld "Dit is de hoofdvraag en daarbij hebben we de volgende deelvragen gevonden"
 
