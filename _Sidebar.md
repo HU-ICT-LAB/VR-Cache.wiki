@@ -8,4 +8,4 @@
 
 # Bijlagen
 
-[Notities](https://github.com/HU-ICT-LAB/VR-Cache/wiki/Notities)
+1. [Notities](https://github.com/HU-ICT-LAB/VR-Cache/wiki/Notities)
