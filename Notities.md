@@ -1,7 +1,7 @@
 # Sprint meetings
 
 - [31-03-2022](https://github.com/HU-ICT-LAB/VR-Cache/wiki/Sprint-meeting-31-03-2022)
-- [14-04-2022](https://github.com/HU-ICT-LAB/VR-Cache/wiki/Meeting-Veron-14-04-2022)
+- [14-04-2022](https://github.com/HU-ICT-LAB/VR-Cache/wiki/Sprint-meeting-14-04-2022)
 
 # Overig
 - [Feedback les 04-04-2022](https://github.com/HU-ICT-LAB/VR-Cache/wiki/Feedback-les-04-04-2022)
