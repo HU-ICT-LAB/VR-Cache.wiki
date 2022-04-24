@@ -32,6 +32,6 @@ In de toekomst zodra het spel meer vorm heeft is het ook belangrijk om te kijken
 
 **Zo min mogelijk tabellen gebruiken in de wiki. De afbakening zou meer in een verhaal moeten zitten in plaats van een tabel. Bepaalde punten zouden al naar voren moeten komen in de aanleiding.**
 
-Een idee voor de toekomst zou eventueel zijn om een eigen coding / browser extensie te maken die helpt met A-Frame en virtual reality.
+**Een idee voor de toekomst zou eventueel zijn om een eigen coding / browser extensie te maken die helpt met A-Frame en virtual reality.
 
 \* Dikgedrukt is voltooid
