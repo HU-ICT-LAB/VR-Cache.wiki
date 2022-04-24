@@ -21,14 +21,14 @@ In de toekomst zodra het spel meer vorm heeft is het ook belangrijk om te kijken
 
 **Belangrijk om te focussen op 1 milestone, extra dingen kunnen later ook nog. Dingen zoals een timer hebben een lagere prioriteit momenteel.**
 
-De opdracht pagina moet duidelijker maken wat de hoofdvraag is en wat de deelvragen zijn. Bijvoorbeeld "Dit is de hoofdvraag en daarbij hebben we de volgende deelvragen gevonden"
+**De opdracht pagina moet duidelijker maken wat de hoofdvraag is en wat de deelvragen zijn. Bijvoorbeeld "Dit is de hoofdvraag en daarbij hebben we de volgende deelvragen gevonden"**
 
 Klein puntje over de hoofdvraag:
 Waar verwarring door is is het stuk "voor mensen met een visuele beperking". Dit zou achter de zodat moeten > "zodat mensen met een visuele beperking"
 
 De deelvragen zouden meer woorden moeten gebruiken uit de hoofdvraag, zo blijven de deelvragen nauw verbonden met de hoofdvraag.
 
-De wiki zou een onderzoeksstuk moeten krijgen waar ingegaan wordt op de hoofdvraag en deelvragen. Op deze pagina kunnen we alles omtrent het onderzoek dat we doen plaatsen.
+**De wiki zou een onderzoeksstuk moeten krijgen waar ingegaan wordt op de hoofdvraag en deelvragen. Op deze pagina kunnen we alles omtrent het onderzoek dat we doen plaatsen.**
 
 **Zo min mogelijk tabellen gebruiken in de wiki. De afbakening zou meer in een verhaal moeten zitten in plaats van een tabel. Bepaalde punten zouden al naar voren moeten komen in de aanleiding.**
 
