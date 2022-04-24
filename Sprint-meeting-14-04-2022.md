@@ -30,6 +30,6 @@ De deelvragen zouden meer woorden moeten gebruiken uit de hoofdvraag, zo blijven
 
 De wiki zou een onderzoeksstuk moeten krijgen waar ingegaan wordt op de hoofdvraag en deelvragen. Op deze pagina kunnen we alles omtrent het onderzoek dat we doen plaatsen.
 
-Zo min mogelijk tabellen gebruiken in de wiki. De afbakening zou meer in een verhaal moeten zitten in plaats van een tabel. Bepaalde punten zouden al naar voren moeten komen in de aanleiding.
+**Zo min mogelijk tabellen gebruiken in de wiki. De afbakening zou meer in een verhaal moeten zitten in plaats van een tabel. Bepaalde punten zouden al naar voren moeten komen in de aanleiding.**
 
 Een idee voor de toekomst zou eventueel zijn om een eigen coding / browser extensie te maken die helpt met A-Frame en virtual reality.
