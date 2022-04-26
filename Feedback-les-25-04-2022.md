@@ -22,3 +22,5 @@ Taken maar 4 uur maken, we kunnen extra story’s over het verdiepen in bepaalde
 Spint meeting met Veron met hun overleggen wat de volgende milestone word en de gehaalde en niet gehaalde taken laten zien 
 
 Axe linter gebruiken om te kijken naar a11y
+
+* Dikgedrukt is voltooid
