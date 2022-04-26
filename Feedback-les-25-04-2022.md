@@ -12,10 +12,10 @@ Woordje “meest” moet weg uit de hoofd vraag.
 
 Deel vragen kunnen een stuk korter en concreter 
 
-Meer uitgebreide toelichting bij MVPs
-MVPs zijn eigenlijk milestones 
+**Meer uitgebreide toelichting bij MVPs
+MVPs zijn eigenlijk milestones**
 
-Userstorys in een extra kolom bij de sprints 
+**Userstorys in een extra kolom bij de sprints**
 
 Taken maar 4 uur maken, we kunnen extra story’s over het verdiepen in bepaalde taken maken
 
