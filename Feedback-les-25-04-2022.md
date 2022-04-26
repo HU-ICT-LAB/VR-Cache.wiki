@@ -1,16 +1,16 @@
 Wiki is nagekeken door Alex.
 Aanpassingen:
 
-Organogram toevoegen bij uitleg stichting 
+**Organogram toevoegen bij uitleg stichting **
 Mike is een stakeholder?
 
 In aanleiding meer hebben over het rekening houden met mensen met een beperking
 
-Onderzoek kan weg en het mag bij de opdracht pagina.
+**Onderzoek kan weg en het mag bij de opdracht pagina.**
 
 **Woordje “meest” moet weg uit de hoofd vraag.**
 
-Deel vragen kunnen een stuk korter en concreter 
+**Deel vragen kunnen een stuk korter en concreter.**
 
 **Meer uitgebreide toelichting bij MVPs,
 MVPs zijn eigenlijk milestones**
