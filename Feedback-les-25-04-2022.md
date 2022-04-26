@@ -8,11 +8,11 @@ In aanleiding meer hebben over het rekening houden met mensen met een beperking
 
 Onderzoek kan weg en het mag bij de opdracht pagina.
 
-Woordje “meest” moet weg uit de hoofd vraag.
+**Woordje “meest” moet weg uit de hoofd vraag.**
 
 Deel vragen kunnen een stuk korter en concreter 
 
-**Meer uitgebreide toelichting bij MVPs
+**Meer uitgebreide toelichting bij MVPs,
 MVPs zijn eigenlijk milestones**
 
 **Userstorys in een extra kolom bij de sprints**
