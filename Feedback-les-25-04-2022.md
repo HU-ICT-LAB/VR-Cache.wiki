@@ -23,4 +23,4 @@ Spint meeting met Veron met hun overleggen wat de volgende milestone word en de 
 
 Axe linter gebruiken om te kijken naar a11y
 
-* Dikgedrukt is voltooid
+/* Dikgedrukt is voltooid
