@@ -1,7 +1,7 @@
 Wiki is nagekeken door Alex.
 Aanpassingen:
 
-**Organogram toevoegen bij uitleg stichting **
+**Organogram toevoegen bij uitleg stichting**
 Mike is een stakeholder?
 
 In aanleiding meer hebben over het rekening houden met mensen met een beperking
