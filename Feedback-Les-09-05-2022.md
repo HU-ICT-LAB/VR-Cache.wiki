@@ -1,5 +1,6 @@
 # Feedback
 Je mag door alles heen lopen (We kunnen dus wel de nieuwe aframe gebruiken?)
+
 Border maken die je terug roept naar het speelveld.
 
 Alleen stories in milestones (learning stories, research story .....), dus geen tasks zelf.
