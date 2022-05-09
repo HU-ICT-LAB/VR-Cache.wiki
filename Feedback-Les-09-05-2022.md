@@ -1,16 +1,13 @@
-- Alleen stories in milestones (learning stories, research story .....)
-- meer gamescore gerelateerde userinterface milestone maken
-- milestones -> losse features
-- timer op laag putje zetten
-- controller gerichte milestones /controller interactie
-- userinterface moet eruit
-- fysiek rondlopen milestone toevoegen
-- gamegebied moet zich aanpassen op basis van user speelveld
-- milestone 6 degree of freedom
-- je mag door bomen heen lopen
+- je mag door alles heen lopen (We kunnen dus wel de nieuwe aframe gebruiken?)
+- Border maken die je terug roept naar het speelveld.
 
-- eerst cache met zaklamp en border
-- daarna bomen toevoegen
+- Alleen stories in milestones (learning stories, research story .....), dus geen tasks zelf.
 
-- object achter ander object mag niet opgenoemd worden want kan niet worden gezien
-- elke wereld is een milestone 
+- Milestone User Interface niet goed!
+- Milestones om toe te voegen: 
+"Gamescore" (Op laag putje zetten), 
+"VR-Controller" (Voor de zaklamp functie en cache aanraken?), 
+"Guardian" (Gebruik maken van een guardian om de wereld schaalbaar te maken),
+Elke wereld die we gaan maken is een losse milestone 
+
+
