@@ -1,11 +1,11 @@
 # Feedback
-Je mag door alles heen lopen (We kunnen dus wel de nieuwe aframe gebruiken?)
+**Je mag door alles heen lopen (We kunnen dus wel de nieuwe aframe gebruiken?)**
 
 Border maken die je terug roept naar het speelveld.
 
-Alleen stories in milestones (learning stories, research story .....), dus geen tasks zelf.
+**Alleen stories in milestones (learning stories, research story .....), dus geen tasks zelf.**
 
-Milestone "User Interface" niet goed!
+**Milestone "User Interface" niet goed!**
 
 ## Milestones om toe te voegen: 
 - **"Gamescore" (Op laag pitje zetten)**
