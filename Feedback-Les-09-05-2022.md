@@ -7,7 +7,7 @@ Alleen stories in milestones (learning stories, research story .....), dus geen 
 
 Milestone "User Interface" niet goed!
 
-**## Milestones om toe te voegen: **
+## **Milestones om toe te voegen: **
 - *"Gamescore" (Op laag pitje zetten)*
 - *"VR-Controller" (Voor de zaklamp functie en cache aanraken?)*
 - *"Six degrees of freedom" (Gebruik maken van een guardian om de wereld schaalbaar te maken + Gebruik maken van fysiek lopen)*
