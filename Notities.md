@@ -8,4 +8,4 @@
 - [Meeting Mike 06-04-2022](https://github.com/HU-ICT-LAB/VR-Cache/wiki/Meeting-Mike-06-04-2022)
 - [Feedback les 25-04-2022](https://github.com/HU-ICT-LAB/VR-Cache/wiki/Les-25-04-2022)
 - [Feedback les 09-05-2022](https://github.com/HU-ICT-LAB/VR-Cache/wiki/Feedback-Les-09-05-2022)
-
+- [Feedback les 01-06-2022](https://github.com/HU-ICT-LAB/VR-Cache/wiki/Feedback-les-01-06-2022)
