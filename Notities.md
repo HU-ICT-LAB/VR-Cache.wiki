@@ -13,5 +13,5 @@
 # Overig
 - [Aanwezigheid](https://github.com/HU-ICT-LAB/VR-Cache/wiki/Aanwezigheid)
 - [Meeting Mike 06-04-2022](https://github.com/HU-ICT-LAB/VR-Cache/wiki/Meeting-Mike-06-04-2022)
-- [User Story Template](https://github.com/HU-ICT-LAB/VR-Cache/wiki/User-Story-Template)
 - [Stichting Accessibility meeting 13-06-2022](https://github.com/HU-ICT-LAB/VR-Cache/wiki/Stichting-Accessibility-meeting-13-06-2022)
+- [User Story Template](https://github.com/HU-ICT-LAB/VR-Cache/wiki/User-Story-Template)
